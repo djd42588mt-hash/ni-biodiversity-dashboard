@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-23T11:47:57Z",
+  "generatedAt": "2026-11-30T12:57:30Z",
   "species": {
     "Apis mellifera": {
-      "totalSequences": 398837,
+      "totalSequences": 398838,
       "byYear": {
         "2016": 4993,
         "2017": 649,
@@ -14,7 +14,7 @@
         "2023": 1050,
         "2024": 2170,
         "2025": 1236,
-        "2026": 626
+        "2026": 627
       },
       "niOriginTotal": 1,
       "error": null
