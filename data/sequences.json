@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:57:30Z",
+  "generatedAt": "2026-12-07T12:40:04Z",
   "species": {
     "Apis mellifera": {
       "totalSequences": 398838,
@@ -92,7 +92,7 @@
       "error": null
     },
     "Varroa destructor": {
-      "totalSequences": 59430,
+      "totalSequences": 59431,
       "byYear": {
         "2016": 174,
         "2017": 22394,
@@ -104,7 +104,7 @@
         "2023": 385,
         "2024": 37,
         "2025": 23,
-        "2026": 34940
+        "2026": 34941
       },
       "niOriginTotal": 0,
       "error": null
@@ -488,7 +488,7 @@
       "error": null
     },
     "Lutra lutra": {
-      "totalSequences": 68002,
+      "totalSequences": 68005,
       "byYear": {
         "2016": 20,
         "2017": 9,
@@ -500,7 +500,7 @@
         "2023": 193,
         "2024": 115,
         "2025": 16,
-        "2026": 0
+        "2026": 3
       },
       "niOriginTotal": 0,
       "error": null

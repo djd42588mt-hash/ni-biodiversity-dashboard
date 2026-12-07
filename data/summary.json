@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:57:56Z",
+  "generatedAt": "2026-12-07T12:40:27Z",
   "currentYear": 2026,
   "speciesCount": 31,
   "overview": {
@@ -20,16 +20,16 @@
         "label": "Broadly stable vs recent years",
         "pctChange": 41,
         "latestCompleteYear": "2025",
-        "latestCompleteYearCount": 132641,
-        "currentYearToDateCount": 60089
+        "latestCompleteYearCount": 132661,
+        "currentYearToDateCount": 61266
       },
       "longTermTrend": {
         "status": "improving",
-        "label": "Improving since 1776-2025 (+211339%)",
-        "pctChange": 211339,
+        "label": "Improving since 1776-2025 (+211787%)",
+        "pctChange": 211787,
         "spanYears": "1776-2025"
       },
-      "totalRecords": 3923522,
+      "totalRecords": 3926690,
       "taxonFilter": {
         "phylum": "Arthropoda"
       }
@@ -40,16 +40,16 @@
         "label": "Broadly stable vs recent years",
         "pctChange": 41,
         "latestCompleteYear": "2025",
-        "latestCompleteYearCount": 132641,
-        "currentYearToDateCount": 60089
+        "latestCompleteYearCount": 132661,
+        "currentYearToDateCount": 61266
       },
       "longTermTrend": {
         "status": "improving",
-        "label": "Improving since 1776-2025 (+211339%)",
-        "pctChange": 211339,
+        "label": "Improving since 1776-2025 (+211787%)",
+        "pctChange": 211787,
         "spanYears": "1776-2025"
       },
-      "totalRecords": 3923522,
+      "totalRecords": 3926690,
       "taxonFilter": {
         "class": "Mammalia"
       }
@@ -60,16 +60,16 @@
         "label": "Broadly stable vs recent years",
         "pctChange": 41,
         "latestCompleteYear": "2025",
-        "latestCompleteYearCount": 132641,
-        "currentYearToDateCount": 60089
+        "latestCompleteYearCount": 132661,
+        "currentYearToDateCount": 61266
       },
       "longTermTrend": {
         "status": "improving",
-        "label": "Improving since 1776-2025 (+211339%)",
-        "pctChange": 211339,
+        "label": "Improving since 1776-2025 (+211787%)",
+        "pctChange": 211787,
         "spanYears": "1776-2025"
       },
-      "totalRecords": 3923522,
+      "totalRecords": 3926690,
       "taxonFilter": {
         "class": "Aves"
       }
@@ -80,16 +80,16 @@
         "label": "Broadly stable vs recent years",
         "pctChange": 41,
         "latestCompleteYear": "2025",
-        "latestCompleteYearCount": 132641,
-        "currentYearToDateCount": 60089
+        "latestCompleteYearCount": 132661,
+        "currentYearToDateCount": 61266
       },
       "longTermTrend": {
         "status": "improving",
-        "label": "Improving since 1776-2025 (+211339%)",
-        "pctChange": 211339,
+        "label": "Improving since 1776-2025 (+211787%)",
+        "pctChange": 211787,
         "spanYears": "1776-2025"
       },
-      "totalRecords": 3923522,
+      "totalRecords": 3926690,
       "taxonFilter": {
         "class": "Actinopterygii"
       }
@@ -100,16 +100,16 @@
         "label": "Broadly stable vs recent years",
         "pctChange": 41,
         "latestCompleteYear": "2025",
-        "latestCompleteYearCount": 132641,
-        "currentYearToDateCount": 60089
+        "latestCompleteYearCount": 132661,
+        "currentYearToDateCount": 61266
       },
       "longTermTrend": {
         "status": "improving",
-        "label": "Improving since 1776-2025 (+211339%)",
-        "pctChange": 211339,
+        "label": "Improving since 1776-2025 (+211787%)",
+        "pctChange": 211787,
         "spanYears": "1776-2025"
       },
-      "totalRecords": 3923522,
+      "totalRecords": 3926690,
       "taxonFilter": {
         "class": "Amphibia"
       }
@@ -120,16 +120,16 @@
         "label": "Broadly stable vs recent years",
         "pctChange": 41,
         "latestCompleteYear": "2025",
-        "latestCompleteYearCount": 132641,
-        "currentYearToDateCount": 60089
+        "latestCompleteYearCount": 132661,
+        "currentYearToDateCount": 61266
       },
       "longTermTrend": {
         "status": "improving",
-        "label": "Improving since 1776-2025 (+211339%)",
-        "pctChange": 211339,
+        "label": "Improving since 1776-2025 (+211787%)",
+        "pctChange": 211787,
         "spanYears": "1776-2025"
       },
-      "totalRecords": 3923522,
+      "totalRecords": 3926690,
       "taxonFilter": {
         "kingdom": "Fungi"
       }
@@ -140,16 +140,16 @@
         "label": "Broadly stable vs recent years",
         "pctChange": 41,
         "latestCompleteYear": "2025",
-        "latestCompleteYearCount": 132641,
-        "currentYearToDateCount": 60089
+        "latestCompleteYearCount": 132661,
+        "currentYearToDateCount": 61266
       },
       "longTermTrend": {
         "status": "improving",
-        "label": "Improving since 1776-2025 (+211339%)",
-        "pctChange": 211339,
+        "label": "Improving since 1776-2025 (+211787%)",
+        "pctChange": 211787,
         "spanYears": "1776-2025"
       },
-      "totalRecords": 3923522,
+      "totalRecords": 3926690,
       "taxonFilter": {
         "kingdom": "Bacteria"
       }
@@ -160,7 +160,7 @@
       "scientificName": "Phytophthora ramorum",
       "commonName": "Sudden oak death pathogen",
       "severity": "high",
-      "message": "Down 71% vs the 2-year average"
+      "message": "Down 75% vs the 2-year average"
     },
     {
       "scientificName": "Salmo salar",
@@ -228,7 +228,7 @@
         "pctChange": 78,
         "latestCompleteYear": "2025",
         "latestCompleteYearCount": 151,
-        "currentYearToDateCount": 40
+        "currentYearToDateCount": 41
       },
       "longTermTrend": {
         "status": "improving",
@@ -240,7 +240,7 @@
         "status": "steady",
         "label": "Sequencing activity continuing at a steady pace"
       },
-      "totalRecords": 1515,
+      "totalRecords": 1516,
       "totalSequences": 303519,
       "niOriginSequences": 0
     },
@@ -253,7 +253,7 @@
         "pctChange": 64,
         "latestCompleteYear": "2025",
         "latestCompleteYearCount": 509,
-        "currentYearToDateCount": 141
+        "currentYearToDateCount": 142
       },
       "longTermTrend": {
         "status": "improving",
@@ -265,7 +265,7 @@
         "status": "accelerating",
         "label": "Sequencing activity has notably picked up recently"
       },
-      "totalRecords": 4318,
+      "totalRecords": 4319,
       "totalSequences": 25492,
       "niOriginSequences": 0
     },
@@ -341,7 +341,7 @@
         "label": "Sequencing activity continuing at a steady pace"
       },
       "totalRecords": 0,
-      "totalSequences": 59430,
+      "totalSequences": 59431,
       "niOriginSequences": 0
     },
     "Vespa velutina": {
@@ -538,8 +538,8 @@
       "category": "Fungi",
       "shortTermTrend": {
         "status": "significant_decline",
-        "label": "Down 71% vs the 2-year average",
-        "pctChange": -71,
+        "label": "Down 75% vs the 2-year average",
+        "pctChange": -75,
         "latestCompleteYear": "2024",
         "latestCompleteYearCount": 1,
         "currentYearToDateCount": null
@@ -554,7 +554,7 @@
         "status": "accelerating",
         "label": "Sequencing activity has notably picked up recently"
       },
-      "totalRecords": 8,
+      "totalRecords": 9,
       "totalSequences": 28429,
       "niOriginSequences": 7
     },
@@ -593,7 +593,7 @@
         "pctChange": 76,
         "latestCompleteYear": "2025",
         "latestCompleteYearCount": 737,
-        "currentYearToDateCount": 108
+        "currentYearToDateCount": 109
       },
       "longTermTrend": {
         "status": "improving",
@@ -605,7 +605,7 @@
         "status": "accelerating",
         "label": "Sequencing activity has notably picked up recently"
       },
-      "totalRecords": 4728,
+      "totalRecords": 4729,
       "totalSequences": 27985,
       "niOriginSequences": 0
     },
@@ -643,7 +643,7 @@
         "pctChange": 89,
         "latestCompleteYear": "2025",
         "latestCompleteYearCount": 1086,
-        "currentYearToDateCount": 235
+        "currentYearToDateCount": 236
       },
       "longTermTrend": {
         "status": "improving",
@@ -655,7 +655,7 @@
         "status": "steady",
         "label": "Sequencing activity continuing at a steady pace"
       },
-      "totalRecords": 6033,
+      "totalRecords": 6034,
       "totalSequences": 44688,
       "niOriginSequences": 0
     },
@@ -718,7 +718,7 @@
         "pctChange": -28,
         "latestCompleteYear": "2025",
         "latestCompleteYearCount": 202,
-        "currentYearToDateCount": 212
+        "currentYearToDateCount": 217
       },
       "longTermTrend": {
         "status": "improving",
@@ -730,7 +730,7 @@
         "status": "steady",
         "label": "Sequencing activity continuing at a steady pace"
       },
-      "totalRecords": 6828,
+      "totalRecords": 6833,
       "totalSequences": 60065,
       "niOriginSequences": 0
     },
@@ -818,7 +818,7 @@
         "pctChange": 135,
         "latestCompleteYear": "2025",
         "latestCompleteYearCount": 64,
-        "currentYearToDateCount": 57
+        "currentYearToDateCount": 58
       },
       "longTermTrend": {
         "status": "improving",
@@ -830,8 +830,8 @@
         "status": "steady",
         "label": "Sequencing activity continuing at a steady pace"
       },
-      "totalRecords": 2875,
-      "totalSequences": 68002,
+      "totalRecords": 2876,
+      "totalSequences": 68005,
       "niOriginSequences": 0
     },
     "Erinaceus europaeus": {
